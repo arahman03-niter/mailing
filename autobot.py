@@ -93,9 +93,21 @@ def add(path, row):
         w.writerow(row)
 
 
+def web_results(query):
+    """Search without Mojeek, which kept timing out. Retry before giving up."""
+    for attempt in range(3):
+        try:
+            return DDGS(timeout=20).text(query, max_results=8,
+                                         backend="duckduckgo,brave,yahoo,startpage")
+        except Exception as e:
+            error = e
+            time.sleep(10 * (attempt + 1))
+    raise error
+
+
 def official_pages(name, query):
     """Web search, keeping only .edu and Canadian university pages."""
-    for hit in DDGS().text(query, max_results=8):
+    for hit in web_results(query):
         url = hit["href"]
         host = urlparse(url).hostname or ""
         if not (host.endswith(".edu") or host.endswith(".ca")):
