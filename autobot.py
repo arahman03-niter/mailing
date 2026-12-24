@@ -77,7 +77,32 @@ class DailyLimit(BaseException):
     pass
 
 
+COLUMNS = {
+    "eligibility.csv": "university,eligible,link,details",
+    "funding.csv": "university,funded,link,quote",
+    "faculty.csv": "university,name",
+    "matches.csv": "id,name,university,score,email,page,reason,subject,body",
+    "sent.csv": "date,email,name",
+}
+
+
+def repair(path):
+    """Put the column headings back if a saved file has lost them."""
+    if not os.path.exists(path):
+        return
+    with open(path, encoding="utf-8-sig") as f:
+        text = f.read()
+    header = COLUMNS[path]
+    first = text.split("\n", 1)[0].strip().replace('"', "").rstrip(",")
+    if first != header:
+        print("Repairing column headings in", path, "- first line was:", first[:80])
+        with open(path, "w", newline="", encoding="utf-8-sig") as f:
+            f.write(header + "\n" + text)
+
+
 def read(path):
+    if path in COLUMNS:
+        repair(path)
     if not os.path.exists(path):
         return []
     with open(path, encoding="utf-8-sig") as f:
