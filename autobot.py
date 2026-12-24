@@ -12,8 +12,8 @@ from ddgs import DDGS
 MY_EMAIL = "atiqurrahman2465@gmail.com"
 FILES = ["CV_Atiqur_Rahman.pdf", "Transcript.pdf"]
 MODEL = "gemini-3.5-flash-lite"   # change if AI Studio shows a different free model
-PER_RUN = 150      # professors to check each run
-DAILY_SEND = 35     # max emails per day
+PER_RUN = 10      # professors to check each run
+DAILY_SEND = 0     # max emails per day
 MIN_SCORE = 75
 
 PROFILE = """Atiqur Rahman, Bangladesh. B.Sc. Industrial and Production Engineering,
