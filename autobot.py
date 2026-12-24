@@ -113,6 +113,8 @@ def ask_gemini(prompt):
         headers={"x-goog-api-key": gemini_key}, timeout=90,
         json={"contents": [{"parts": [{"text": prompt}]}],
               "generationConfig": {"responseMimeType": "application/json"}})
+    if r.status_code in (400, 401, 403, 404):
+        raise SystemExit(f"Gemini error {r.status_code}: {r.text[:500]}")
     r.raise_for_status()
     return json.loads(r.json()["candidates"][0]["content"]["parts"][0]["text"])
 
