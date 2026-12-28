@@ -1,0 +1,76 @@
+﻿id,name,university,score,email,page,reason,subject,body
+Benjamin Adam|Oregon State University,Benjamin Adam,Oregon State University,0,,,no official page found,,
+Bahman Abbasi|Oregon State University,Bahman Abbasi,Oregon State University,70,AbbasiB@oregonstate.edu,https://engineering.oregonstate.edu/about/directory/bahman-abbasi,"The paper applies multi‑objective Bayesian optimization to a water‑energy system, aligning with the candidate's expertise in operations research, scheduling, and multi‑objective optimization.","Prospective graduate student, Fall 2027: Atiqur Rahman","Dear Professor Abbasi,
+
+I hope you are doing well. My name is Atiqur Rahman, and I hold a B.Sc. in Industrial and Production Engineering from the University of Dhaka. I graduated with a CGPA of 3.75/4.00 and won an IEOM Best Paper Award in Supply Chain and Logistics. Currently, I work in central planning at Snowtex Sportswear Ltd., where I schedule capacity across 25 active sewing lines. I also use Python, Gurobi, and Arena Simulation to optimize production workflows. I am seeking a funded MS or direct PhD position for Fall 2027.
+
+Your work on multi‑objective optimization for water‑energy systems matches my manufacturing background. I recently read your paper, ""MULTI-OBJECTIVE BAYESIAN METHOD FOR ENHANCED HDH SYSTEM DESIGN"". In this study, you In this study, you apply a multi‑objective Bayesian framework to enhance the design and performance of humidification‑dehumidification (HDH) systems for water‑energy integration. Both the candidate and the paper focus on advanced optimization techniques to improve complex engineering processes.
+
+I would love to conduct research under your supervision at Oregon State University. I have attached my CV and transcript for your review. If you have time, I would appreciate a brief online meeting to discuss your research.
+
+Thank you for your time.
+
+Best regards,
+Atiqur Rahman"
+Sourabh Apte|Oregon State University,Sourabh Apte,Oregon State University,22,sva@engr.oregonstate.edu,https://engineering.oregonstate.edu/about/directory/sourabh-apte,"The professor's research focuses on multiphase turbulent flows and sediment transport, which only loosely overlaps with the candidate's interests in operations research and line balancing; there is no direct methodological match.","Prospective graduate student, Fall 2027: Atiqur Rahman","Dear Professor Apte,
+
+I hope you are doing well. My name is Atiqur Rahman, and I hold a B.Sc. in Industrial and Production Engineering from the University of Dhaka. I graduated with a CGPA of 3.75/4.00 and won an IEOM Best Paper Award in Supply Chain and Logistics. Currently, I work in central planning at Snowtex Sportswear Ltd., where I schedule capacity across 25 active sewing lines. I also use Python, Gurobi, and Arena Simulation to optimize production workflows. I am seeking a funded MS or direct PhD position for Fall 2027.
+
+Your work on multiphase turbulent flow in porous media matches my manufacturing background. I recently read your paper, ""Momentum transport and interfacial turbulence across the sediment–water interface in rough permeable beds"". In this study, you In this study, you investigate momentum transport mechanisms across a sediment–water interface using laboratory measurements and predictive numerical simulations. My experience with simulation tools for production lines shows familiarity with complex system modeling, which is also essential for studying turbulent flows in porous media.
+
+I would love to conduct research under your supervision at Oregon State University. I have attached my CV and transcript for your review. If you have time, I would appreciate a brief online meeting to discuss your research.
+
+Thank you for your time.
+
+Best regards,
+Atiqur Rahman"
+Ravi Balasubramanian|Oregon State University,Ravi Balasubramanian,Oregon State University,30,ravi.balasubramanian@oregonstate.edu,https://engineering.oregonstate.edu/about/directory?field_osu_organizations_target_id=All&term_node_tid_depth=166&field_c_engr_discipline_target_id=17&page=0,"The paper on state and action selection for in‑hand manipulation involves reinforcement learning and simulation, which loosely aligns with your interests in simulation and scheduling, though the domain (robotics) differs from manufacturing line balancing","Prospective graduate student, Fall 2027: Atiqur Rahman","Dear Professor Balasubramanian,
+
+I hope you are doing well. My name is Atiqur Rahman, and I hold a B.Sc. in Industrial and Production Engineering from the University of Dhaka. I graduated with a CGPA of 3.75/4.00 and won an IEOM Best Paper Award in Supply Chain and Logistics. Currently, I work in central planning at Snowtex Sportswear Ltd., where I schedule capacity across 25 active sewing lines. I also use Python, Gurobi, and Arena Simulation to optimize production workflows. I am seeking a funded MS or direct PhD position for Fall 2027.
+
+Your work on Reinforcement learning for manipulation matches my manufacturing background. I recently read your paper, ""Evaluating the Effect of State and Action Selection on In-Hand Manipulation Performance for Transferability"". In this study, you In this study, you explore how the choice of state and action representations impacts the transferability of learned manipulation policies across simulated and real robotic hands. Both your line‑balancing work and this paper seek to improve system performance through optimized decision models
+
+I would love to conduct research under your supervision at Oregon State University. I have attached my CV and transcript for your review. If you have time, I would appreciate a brief online meeting to discuss your research.
+
+Thank you for your time.
+
+Best regards,
+Atiqur Rahman"
+Brian Bay|Oregon State University,Brian Bay,Oregon State University,12,brian.bay@oregonstate.edu,https://engineering.oregonstate.edu/about/directory/brian-bay,"The professor's work focuses on digital volume correlation and imaging of fibrous materials, which is only tangentially related to the applicant's interests in operations research, scheduling, and line balancing; no direct overlap in methods or application domains was found.","Prospective graduate student, Fall 2027: Atiqur Rahman","Dear Professor Bay,
+
+I hope you are doing well. My name is Atiqur Rahman, and I hold a B.Sc. in Industrial and Production Engineering from the University of Dhaka. I graduated with a CGPA of 3.75/4.00 and won an IEOM Best Paper Award in Supply Chain and Logistics. Currently, I work in central planning at Snowtex Sportswear Ltd., where I schedule capacity across 25 active sewing lines. I also use Python, Gurobi, and Arena Simulation to optimize production workflows. I am seeking a funded MS or direct PhD position for Fall 2027.
+
+Your work on digital volume correlation of fibrous materials matches my manufacturing background. I recently read your paper, ""Multimodal X-ray imaging reveals hierarchical fibre mechanics"". In this study, you In this study, you develop a multimodal X‑ray imaging workflow that maps fibril‑to‑fibre mechanics across a three‑dimensional volume of a biological or engineered fibrous sample. My experience with simulation and optimization of sewing line schedules uses similar quantitative modeling tools as those applied to evaluate mechanical performance in the paper.
+
+I would love to conduct research under your supervision at Oregon State University. I have attached my CV and transcript for your review. If you have time, I would appreciate a brief online meeting to discuss your research.
+
+Thank you for your time.
+
+Best regards,
+Atiqur Rahman"
+David L. Blunck|Oregon State University,David L. Blunck,Oregon State University,15,david.blunck@oregonstate.edu,https://engineering.oregonstate.edu/about/directory/david-l-blunck,"The professor researches combustion and fire behavior, which is unrelated to your operations‑research focus on assembly line balancing and scheduling, so the thematic overlap is minimal.","Prospective graduate student, Fall 2027: Atiqur Rahman","Dear Professor Blunck,
+
+I hope you are doing well. My name is Atiqur Rahman, and I hold a B.Sc. in Industrial and Production Engineering from the University of Dhaka. I graduated with a CGPA of 3.75/4.00 and won an IEOM Best Paper Award in Supply Chain and Logistics. Currently, I work in central planning at Snowtex Sportswear Ltd., where I schedule capacity across 25 active sewing lines. I also use Python, Gurobi, and Arena Simulation to optimize production workflows. I am seeking a funded MS or direct PhD position for Fall 2027.
+
+Your work on combustion ignition behavior matches my manufacturing background. I recently read your paper, ""Ignition and burning behavior of live foliage: single elements vs. groups"". In this study, you In this study, you investigated the ignition and burning behavior of single foliage elements and foliage groups under controlled convective heating, observing droplet ejection and early heat release especially in conifer groups. Both works involve analyzing complex physical processes, but your expertise is in optimizing manufacturing lines while this paper examines fire dynamics
+
+I would love to conduct research under your supervision at Oregon State University. I have attached my CV and transcript for your review. If you have time, I would appreciate a brief online meeting to discuss your research.
+
+Thank you for your time.
+
+Best regards,
+Atiqur Rahman"
+Matthew Campbell|Oregon State University,Matthew Campbell,Oregon State University,0,,,no official page found,,
+David Cann|Oregon State University,David Cann,Oregon State University,0,,,no official page found,,
+Joseph Davidson|Oregon State University,Joseph Davidson,Oregon State University,32,joseph.davidson@oregonstate.edu,https://engineering.oregonstate.edu/about/directory/joseph-davidson,"The paper deals with robotic manipulation and learning from demonstrations, which involves optimization and planning, but it is focused on fruit harvesting rather than manufacturing line balancing or scheduling, making the thematic overlap modest.","Prospective graduate student, Fall 2027: Atiqur Rahman","Dear Professor Davidson,
+
+I hope you are doing well. My name is Atiqur Rahman, and I hold a B.Sc. in Industrial and Production Engineering from the University of Dhaka. I graduated with a CGPA of 3.75/4.00 and won an IEOM Best Paper Award in Supply Chain and Logistics. Currently, I work in central planning at Snowtex Sportswear Ltd., where I schedule capacity across 25 active sewing lines. I also use Python, Gurobi, and Arena Simulation to optimize production workflows. I am seeking a funded MS or direct PhD position for Fall 2027.
+
+Your work on robotic manipulation and learning from demonstration matches my manufacturing background. I recently read your paper, ""Learning from kinodynamic demonstrations for robotic selective fruit harvesting"". In this study, you In this study, you apply kinodynamic learning techniques to enable a robot to perform selective fruit harvesting by integrating visual and tactile feedback for multi-phase task execution. Both my work on assembly line balancing and this paper use optimization tools (e.g., Python, Gurobi) to improve operational efficiency in complex processes
+
+I would love to conduct research under your supervision at Oregon State University. I have attached my CV and transcript for your review. If you have time, I would appreciate a brief online meeting to discuss your research.
+
+Thank you for your time.
+
+Best regards,
+Atiqur Rahman"
