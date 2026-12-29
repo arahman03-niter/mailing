@@ -59,3 +59,22 @@ Dalhousie University,no,,requirements not found
 Trine University,no,,requirements not found
 University of North Texas,no,,requirements not found
 Oregon State University,yes,https://admissions.oregonstate.edu/international/programs/graduate-programs/industrial-engineering,"{""min_ielts"": 6.5, ""min_band"": null, ""min_gpa_4_scale"": 3.0, ""gre_required"": null, ""rejects_one_skill_retake"": null}"
+"University of Maryland, College Park",no,,requirements not found
+Auburn University,no,https://bulletin.auburn.edu/thegraduateschool/admissions/,"{""min_ielts"": 6.5, ""min_band"": 6.5, ""min_gpa_4_scale"": 2.75, ""gre_required"": null, ""rejects_one_skill_retake"": null}"
+University of Oklahoma,no,,requirements not found
+Wayne State University,no,https://gradschool.wayne.edu/admissions/english-proficiency,"{""min_ielts"": 6.5, ""min_band"": 6.5, ""min_gpa_4_scale"": null, ""gre_required"": null, ""rejects_one_skill_retake"": false}"
+McGill University,no,https://www.mcgill.ca/gradapplicants/how-apply/you-apply-mcgill/proficiency,"{""min_ielts"": 6.5, ""min_band"": 6.5, ""min_gpa_4_scale"": null, ""gre_required"": false, ""rejects_one_skill_retake"": true}"
+"University of California, Berkeley",no,,requirements not found
+Université du Québec à Trois-Rivières,no,,requirements not found
+Louisiana State University,no,,requirements not found
+Mississippi State University,no,https://www.grad.msstate.edu/prospective-students/apply-now/general-admissions-requirements/test-scores,"{""min_ielts"": 53, ""min_band"": 53, ""min_gpa_4_scale"": null, ""gre_required"": false, ""rejects_one_skill_retake"": false}"
+University of Arizona,no,,requirements not found
+Université Laval,no,,requirements not found
+Kennesaw State University,no,https://www.kennesaw.edu/admissions/graduate/application-process/international.php,"{""min_ielts"": 6.5, ""min_band"": 6.5, ""min_gpa_4_scale"": null, ""gre_required"": null, ""rejects_one_skill_retake"": null}"
+The University of Texas at Arlington,no,,requirements not found
+New Mexico State University,yes,https://gradschool.nmsu.edu/future-students/requirements/english-proficiency-transcript-evaluation.html,"{""min_ielts"": 6.0, ""min_band"": 6.0, ""min_gpa_4_scale"": null, ""gre_required"": null, ""rejects_one_skill_retake"": null}"
+University of Central Florida,no,,requirements not found
+University of New Haven,yes,https://www.newhaven.edu/admissions/graduate/international/admission-requirements/index.php,"{""min_ielts"": 6.0, ""min_band"": 6.0, ""min_gpa_4_scale"": null, ""gre_required"": false, ""rejects_one_skill_retake"": null}"
+Yale University,no,https://gsas.yale.edu/admissions/phdmasters-application-process/guidance-international-students,"{""min_ielts"": 8.0, ""min_band"": 8.0, ""min_gpa_4_scale"": null, ""gre_required"": null, ""rejects_one_skill_retake"": null}"
+"University of California, Los Angeles",no,,requirements not found
+University of Pittsburgh,yes,https://www.provost.pitt.edu/assessment-english-language-proficiency-admission/english-language-proficiency-test-score,"{""min_ielts"": 6.5, ""min_band"": null, ""min_gpa_4_scale"": null, ""gre_required"": null, ""rejects_one_skill_retake"": null}"
